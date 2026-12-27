@@ -1,0 +1,180 @@
+{
+  "note": "CME Group contract specs, checked December 2026. USD per contract.",
+  "rows": [
+    {
+      "symbol": "ES",
+      "name": "E-mini S&P 500",
+      "tick_size": 0.25,
+      "tick_value_usd": 12.5,
+      "point_value_usd": 50
+    },
+    {
+      "symbol": "MES",
+      "name": "Micro E-mini S&P 500",
+      "tick_size": 0.25,
+      "tick_value_usd": 1.25,
+      "point_value_usd": 5
+    },
+    {
+      "symbol": "NQ",
+      "name": "E-mini Nasdaq-100",
+      "tick_size": 0.25,
+      "tick_value_usd": 5,
+      "point_value_usd": 20
+    },
+    {
+      "symbol": "MNQ",
+      "name": "Micro E-mini Nasdaq-100",
+      "tick_size": 0.25,
+      "tick_value_usd": 0.5,
+      "point_value_usd": 2
+    },
+    {
+      "symbol": "YM",
+      "name": "E-mini Dow",
+      "tick_size": 1,
+      "tick_value_usd": 5,
+      "point_value_usd": 5
+    },
+    {
+      "symbol": "MYM",
+      "name": "Micro E-mini Dow",
+      "tick_size": 1,
+      "tick_value_usd": 0.5,
+      "point_value_usd": 0.5
+    },
+    {
+      "symbol": "RTY",
+      "name": "E-mini Russell 2000",
+      "tick_size": 0.1,
+      "tick_value_usd": 5,
+      "point_value_usd": 50
+    },
+    {
+      "symbol": "M2K",
+      "name": "Micro E-mini Russell 2000",
+      "tick_size": 0.1,
+      "tick_value_usd": 0.5,
+      "point_value_usd": 5
+    },
+    {
+      "symbol": "CL",
+      "name": "WTI Crude Oil",
+      "tick_size": 0.01,
+      "tick_value_usd": 10,
+      "point_value_usd": 1000
+    },
+    {
+      "symbol": "MCL",
+      "name": "Micro WTI Crude Oil",
+      "tick_size": 0.01,
+      "tick_value_usd": 1,
+      "point_value_usd": 100
+    },
+    {
+      "symbol": "QM",
+      "name": "E-mini Crude Oil",
+      "tick_size": 0.025,
+      "tick_value_usd": 12.5,
+      "point_value_usd": 500
+    },
+    {
+      "symbol": "NG",
+      "name": "Henry Hub Natural Gas",
+      "tick_size": 0.001,
+      "tick_value_usd": 10,
+      "point_value_usd": 10000
+    },
+    {
+      "symbol": "MNG",
+      "name": "Micro Henry Hub Natural Gas",
+      "tick_size": 0.001,
+      "tick_value_usd": 1,
+      "point_value_usd": 1000
+    },
+    {
+      "symbol": "QG",
+      "name": "E-mini Natural Gas",
+      "tick_size": 0.005,
+      "tick_value_usd": 12.5,
+      "point_value_usd": 2500
+    },
+    {
+      "symbol": "GC",
+      "name": "Gold",
+      "tick_size": 0.1,
+      "tick_value_usd": 10,
+      "point_value_usd": 100
+    },
+    {
+      "symbol": "MGC",
+      "name": "Micro Gold",
+      "tick_size": 0.1,
+      "tick_value_usd": 1,
+      "point_value_usd": 10
+    },
+    {
+      "symbol": "SI",
+      "name": "Silver",
+      "tick_size": 0.005,
+      "tick_value_usd": 25,
+      "point_value_usd": 5000
+    },
+    {
+      "symbol": "SIL",
+      "name": "Micro Silver (1,000 oz)",
+      "tick_size": 0.005,
+      "tick_value_usd": 5,
+      "point_value_usd": 1000
+    },
+    {
+      "symbol": "SIC",
+      "name": "100-Ounce Silver",
+      "tick_size": 0.01,
+      "tick_value_usd": 1,
+      "point_value_usd": 100
+    },
+    {
+      "symbol": "HG",
+      "name": "Copper",
+      "tick_size": 0.0005,
+      "tick_value_usd": 12.5,
+      "point_value_usd": 25000
+    },
+    {
+      "symbol": "MHG",
+      "name": "Micro Copper",
+      "tick_size": 0.0005,
+      "tick_value_usd": 1.25,
+      "point_value_usd": 2500
+    },
+    {
+      "symbol": "6E",
+      "name": "Euro FX",
+      "tick_size": 0.00005,
+      "tick_value_usd": 6.25,
+      "point_value_usd": 125000
+    },
+    {
+      "symbol": "M6E",
+      "name": "Micro EUR/USD",
+      "tick_size": 0.0001,
+      "tick_value_usd": 1.25,
+      "point_value_usd": 12500
+    },
+    {
+      "symbol": "MBT",
+      "name": "Micro Bitcoin",
+      "tick_size": 5,
+      "tick_value_usd": 0.5,
+      "point_value_usd": 0.1
+    },
+    {
+      "symbol": "MET",
+      "name": "Micro Ether",
+      "tick_size": 0.5,
+      "tick_value_usd": 0.05,
+      "point_value_usd": 0.1
+    }
+  ]
+}

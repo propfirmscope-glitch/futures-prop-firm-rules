@@ -1,0 +1,26 @@
+symbol,name,tick_size,tick_value_usd,point_value_usd
+ES,E-mini S&P 500,0.25,12.5,50
+MES,Micro E-mini S&P 500,0.25,1.25,5
+NQ,E-mini Nasdaq-100,0.25,5,20
+MNQ,Micro E-mini Nasdaq-100,0.25,0.5,2
+YM,E-mini Dow,1,5,5
+MYM,Micro E-mini Dow,1,0.5,0.5
+RTY,E-mini Russell 2000,0.1,5,50
+M2K,Micro E-mini Russell 2000,0.1,0.5,5
+CL,WTI Crude Oil,0.01,10,1000
+MCL,Micro WTI Crude Oil,0.01,1,100
+QM,E-mini Crude Oil,0.025,12.5,500
+NG,Henry Hub Natural Gas,0.001,10,10000
+MNG,Micro Henry Hub Natural Gas,0.001,1,1000
+QG,E-mini Natural Gas,0.005,12.5,2500
+GC,Gold,0.1,10,100
+MGC,Micro Gold,0.1,1,10
+SI,Silver,0.005,25,5000
+SIL,"Micro Silver (1,000 oz)",0.005,5,1000
+SIC,100-Ounce Silver,0.01,1,100
+HG,Copper,0.0005,12.5,25000
+MHG,Micro Copper,0.0005,1.25,2500
+6E,Euro FX,0.00005,6.25,125000
+M6E,Micro EUR/USD,0.0001,1.25,12500
+MBT,Micro Bitcoin,5,0.5,0.1
+MET,Micro Ether,0.5,0.05,0.1
